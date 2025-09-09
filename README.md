@@ -1,3 +1,26 @@
+# rlvm-0.14_fork
+[WIP] My RLVM fork.  
+
+## Bugs and TODO
+* (TODO) Remove gl4es, but it's too difficult  
+* (TODO) Remove boost, but it's too difficult  
+
+## Ref
+* https://github.com/eglaysher/rlvm
+* (gl4es) https://github.com/xyzz/rlvm-android/blob/master/buildscripts/build.sh
+* https://github.com/ptitSeb/gl4es  
+* eglaysher-rlvm-e38cda7_v3.tar.gz
+
+## (TODO) How to build for Xubuntu 20.04 64bit
+* $ make clean && make -j8
+
+## (TODO) How to build for Trimui Smart Pro
+* $ make MIYOO=2 clean && make MIYOO=2 -j8
+
+## Original Readme
+
+=====================
+
 rlvm: A RealLive interpreter for Linux and OSX.
 ===============================================
 
